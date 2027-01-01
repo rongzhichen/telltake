@@ -1,6 +1,6 @@
 # ADR-058: Require explicit reanalysis after transcript correction
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
 
 ## Context

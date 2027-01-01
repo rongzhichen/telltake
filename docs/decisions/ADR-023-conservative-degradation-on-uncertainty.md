@@ -1,6 +1,6 @@
 # ADR-023: Degrade conservatively when analysis is uncertain
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

@@ -1,9 +1,11 @@
 # ADR-084: Review and edit Creator take groups independently of inclusion
 
-- Status: Accepted
+- Status: Superseded by ADR-121
+- Note (2026-11-15): The implementation was removed by ADR-121. The code is kept on the git branch `archive/take-analysis-story-cut`; projects made by earlier builds still open.
 - Date: 2026-09-16
 - Scope: EC-11; implements ADR-038–043 and ADR-073's current-group invariants;
   extends ADR-082's undo evidence to group edits.
+- Note (2026-11-15): A new project cannot contain a take group: only the take analysis of ADR-079 writes them, and the app no longer runs it. The controls appear only for projects made by earlier builds.
 
 ## Decision
 

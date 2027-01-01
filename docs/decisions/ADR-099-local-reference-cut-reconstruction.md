@@ -1,8 +1,9 @@
 # ADR-099: Local reference-cut reconstruction pilot
 
-- Status: Accepted
+- Status: Accepted; tooling, not the app
 - Date: 2026-09-18
 - Scope: user-requested EC-20 pilot; does not change Creator Cut or dataset rules
+- Note (2026-11-15): This is the `EasycutReference` command-line tool. The roadmap's measurement stage builds on it.
 
 ## Decision
 
@@ -52,7 +53,7 @@ nor establishes a rate for every segment. Thresholds remain uncalibrated.
 
 The normal-speed pilot is diagnostic, not a verified reference cut. The user
 subsequently authorized constant-speed reconstruction and a local rerun. See the
-[workflow](../workflows/reference-reconstruction-workflow.md#selected-pilot-result-2026-09-18)
+[workflow](../evaluation/reference-reconstruction.md)
 for measured output and remaining work.
 
 ## Authorized constant-speed extension (report v2)

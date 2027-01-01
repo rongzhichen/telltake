@@ -1,6 +1,6 @@
 # ADR-014: Keep the v1 editing model utterance-centric
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

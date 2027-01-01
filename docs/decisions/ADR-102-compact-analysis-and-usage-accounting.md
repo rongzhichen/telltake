@@ -1,9 +1,10 @@
 # ADR-102: Compact text-analysis transport and retain usage evidence
 
-- Status: Accepted
+- Status: Superseded in part by ADR-113
 - Date: 2026-09-18
 - Scope: Improvement point 4; EC-06, EC-10 and EC-19 adapters
 - Amends: ADR-100 configuration versions; supplements ADR-079/083 stage evidence
+- Note (2026-11-15): The saved usage and cost evidence is in force (`AnalysisUsageMeter`). The compact Luna request transport was deleted with the Luna client.
 
 ## Decision
 

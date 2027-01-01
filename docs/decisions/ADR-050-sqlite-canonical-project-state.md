@@ -1,6 +1,6 @@
 # ADR-050: Make SQLite the canonical project-state store
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
 
 ## Context

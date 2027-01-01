@@ -1,6 +1,6 @@
 # ADR-016: Use a target duration range for story-cut generation
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

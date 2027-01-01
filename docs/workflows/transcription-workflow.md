@@ -1,3 +1,5 @@
+> **Historical v1 specification.** For Telltake 1.1.0, see the [current documentation](../README.md) and [release notes](../../CHANGELOG.md).
+
 # Durable project transcription
 
 EC-04 provides `ProjectTranscriptionCoordinator` and `ProjectPackageStore`

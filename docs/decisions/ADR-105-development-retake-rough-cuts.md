@@ -1,7 +1,12 @@
 # ADR-105: Narrow retake rough cuts with reversible boundaries
 
-Status: Accepted for development-only use, September 18, 2026.
-Related: ADR-086, ADR-099, ADR-103, ADR-104. Scope: improvement Point 6 only.
+**Status:** Superseded by ADR-121 (development-only, 2026-09-18).
+
+Note (2026-11-15): The implementation was removed by ADR-121. The code is kept on the git branch `archive/take-analysis-story-cut`; projects made by earlier builds still open.
+
+**Related:** ADR-086, ADR-099, ADR-103, ADR-104. Scope: improvement Point 6 only.
+
+**Note (2026-11-15):** The bounded retake pipeline runs only in the `EasycutRetakes` command-line tool. The "Adjust AI cut edges…" control ships, but it acts only on recommendations with reason `verified_local_retake`, which only that tool writes, so it does nothing in a project made by the app. The September 19 section describes a passage adapter that was removed on 2026-09-21 (ADR-113).
 
 ## Decision
 
@@ -82,7 +87,7 @@ and source/reference correspondence. Development examples, synthetic fixtures an
 an unreviewed source reconstruction are not held-out quality evidence.
 
 The implementation and one real cut are demonstrated in the
-[development report]. High precision,
+development report. High precision,
 clipped-speech rate, recall and active human review time remain unestablished.
 Point 6's quality validation is not closed and Point 7 has not started.
 

@@ -1,3 +1,5 @@
+> **Historical v1 specification.** For Telltake 1.1.0, see the [current documentation](../README.md) and [release notes](../../CHANGELOG.md).
+
 # Clean Cut operations (EC-07)
 
 Call `ProjectPackageStore.materializeCleanCut(at:run:)` with a sealed successful

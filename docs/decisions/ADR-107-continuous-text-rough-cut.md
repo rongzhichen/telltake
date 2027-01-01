@@ -1,7 +1,9 @@
 # ADR-107: Continuous transcript cleanup as a reversible rough cut
 
-Status: Accepted for the local macOS validation workflow, September 19, 2026.
-Related: ADR-103, ADR-104, ADR-105, ADR-106; Point 6 integration.
+**Status:** Accepted, 2026-09-19.
+**Related:** ADR-103, ADR-104, ADR-105, ADR-106; Point 6 integration.
+
+**Note (2026-11-15):** This is the analysis the shipped app runs. It supersedes ADR-100's model choice and ADR-080 in part. The prompt is still `text-cleanup-continuity-v2`; the application policy recorded with each run is now `continuity-rough-cut-v3-all-gaps` (ADR-109), not the `continuity-rough-cut-v1` named below. ADR-111 reopens the model and reasoning choice, subject to measurement.
 
 ## Decision
 

@@ -1,7 +1,9 @@
 # ADR-109: Default removal of gaps enclosed by removed utterances
 
-Status: Accepted for the local macOS workflow, September 19, 2026.
-Related: ADR-107 and ADR-108.
+**Status:** Accepted, 2026-09-19.
+**Related:** ADR-107 and ADR-108.
+
+**Note (2026-11-15):** Shipped. Besides ADR-107, this narrows ADR-060 and changes the two-second display rule in ADR-062 and ADR-078, which the text below does not name.
 
 ## Decision
 

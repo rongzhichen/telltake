@@ -1,6 +1,6 @@
 # ADR-031: Treat Creator Cut changes as feedback by default
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

@@ -1,8 +1,9 @@
 # ADR-076: Enforce dataset consent through a shared registry
 
-- Status: Accepted
+- Status: Accepted; tooling, not the app
 - Date: 2026-09-15
 - Scope: EC-18A; implements ADR-029–ADR-031 and ADR-073
+- Note (2026-11-15): No app or command-line target calls the dataset registry; only its tests do (checked 2026-11-15). It is kept for the evaluation work in the roadmap.
 
 ## Decision
 

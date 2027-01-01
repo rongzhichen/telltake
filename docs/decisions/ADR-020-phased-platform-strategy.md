@@ -1,6 +1,6 @@
 # ADR-020: Build and validate on macOS, target iPhone for creators
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

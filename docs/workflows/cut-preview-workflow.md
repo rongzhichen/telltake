@@ -1,3 +1,5 @@
+> **Historical v1 specification.** For Telltake 1.1.0, see the [current documentation](../README.md) and [release notes](../../CHANGELOG.md).
+
 # Selected-cut preview and approval
 
 EC-15 adds full-cut playback to the transcript review window. Select Clean, Story,

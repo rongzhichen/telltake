@@ -1,7 +1,8 @@
 # ADR-062: Show curated non-speech context rows
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
+- Note (2026-11-15): Changed by ADR-109: gaps are no longer curated by a two-second threshold. Every positive gap on a clip with complete transcription coverage is a visible row, derived when the review is read; no shipped code writes the stored `non_speech_context_span` table.
 
 ## Context
 

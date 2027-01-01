@@ -1,6 +1,6 @@
 # ADR-040: Mark creator-confirmed take groups distinctly
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

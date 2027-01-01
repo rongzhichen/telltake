@@ -1,8 +1,9 @@
 # ADR-096: Preserve segments with zero-duration word alignment
 
-- Status: Accepted
+- Status: Superseded by ADR-106
 - Date: 2026-09-18
 - Scope: EC-19; supplements ADR-077, ADR-079 and ADR-095
+- Note (2026-11-15): Superseded for the app. This rule applies to the Whisper client in `EasycutCloudDev`, which only the command-line tools link.
 
 An authorized user-run transcription was rejected because Whisper supplied a
 word starting and ending at 2.740 seconds. The user approved conservative handling

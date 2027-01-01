@@ -1,6 +1,6 @@
 # ADR-021: Persist a reopenable, portable edit-state project
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

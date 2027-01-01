@@ -1,6 +1,6 @@
 # ADR-035: Infer clip order, then freeze a creator-confirmed sequence
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

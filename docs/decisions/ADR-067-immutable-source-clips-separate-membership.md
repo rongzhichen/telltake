@@ -1,6 +1,6 @@
 # ADR-067: Keep source clips immutable and sequence membership separate
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
 
 ## Context

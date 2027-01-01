@@ -1,6 +1,6 @@
 # ADR-044: Use sequence distance only as a candidate-search guardrail
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-26
 
 ## Context

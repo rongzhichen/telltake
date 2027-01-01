@@ -1,6 +1,6 @@
 # ADR-010: Review a complete story cut against a clean-cut baseline
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

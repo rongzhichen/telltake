@@ -1,3 +1,5 @@
+> **Historical v1 specification.** For Telltake 1.1.0, see the [current documentation](../README.md) and [release notes](../../CHANGELOG.md).
+
 # Local reference-cut reconstruction
 
 EC-20 is an operator pilot, not an automatic evaluation/training pipeline. It

@@ -1,6 +1,6 @@
 # ADR-028: Evaluate AI Clean Cut with precision-first safety metrics
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

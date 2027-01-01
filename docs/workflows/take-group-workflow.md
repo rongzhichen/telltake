@@ -1,3 +1,5 @@
+> **Historical v1 specification.** For Telltake 1.1.0, see the [current documentation](../README.md) and [release notes](../../CHANGELOG.md).
+
 # Take-group review and editing (EC-11)
 
 Transcript review now shows confirmed groups as a preferred row with **Take N of N**.

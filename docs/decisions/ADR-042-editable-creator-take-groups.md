@@ -1,6 +1,6 @@
 # ADR-042: Let creators edit take-group membership
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

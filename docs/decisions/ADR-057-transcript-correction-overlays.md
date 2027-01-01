@@ -1,6 +1,6 @@
 # ADR-057: Store creator transcript corrections as overlays
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
 
 ## Context

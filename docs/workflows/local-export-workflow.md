@@ -1,3 +1,5 @@
+> **Historical v1 specification.** For Telltake 1.1.0, see the [current documentation](../README.md) and [release notes](../../CHANGELOG.md).
+
 # Local MP4 export
 
 Select a Clean, Story or Creator Cut, play its full preview and explicitly approve

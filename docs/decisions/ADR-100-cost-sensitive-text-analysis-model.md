@@ -1,9 +1,10 @@
 # ADR-100: Use GPT-5.6 Luna for cost-sensitive text analysis
 
-- Status: Accepted
+- Status: Superseded by ADR-107
 - Date: 2026-09-18
 - Scope: Take/repetition and Story analysis after EC-19 integration
 - Amends: ADR-093 and ADR-094 initial `gpt-5.6-terra` model choice
+- Note (2026-11-15): Superseded for the model choice: the app's only text model is GPT-5.6 Sol, and the Luna analysis client was removed on 2026-09-21 (ADR-113; see the last amendment below). ADR-111 reopens the model choice, subject to measurement.
 
 ## Decision
 
@@ -53,4 +54,4 @@ Later the same day the Luna analysis client was removed from the desktop app
 altogether: the AI Rough Cut (ADR-107, GPT-5.6 Sol) is the only analysis the app
 runs, so validation now checks Sol alone. Luna remains selectable in the
 `EasycutTextCleanup` experiment tool. The Core take-analysis and Story Cut model is
-retained for saved projects; its retirement is tracked in `docs/post-launch-actions.md`.
+retained for saved projects; its retirement is tracked in `docs/roadmap.md` (Stage 1; originally `docs/history/post-launch-actions.md`).

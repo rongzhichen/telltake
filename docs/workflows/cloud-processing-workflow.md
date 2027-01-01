@@ -1,3 +1,5 @@
+> **Historical v1 specification.** For Telltake 1.1.0, see the [current documentation](../README.md) and [release notes](../../CHANGELOG.md).
+
 # Cloud processing: EC-19 testing integration
 
 ## Current status — integration validation complete (2026-09-18)

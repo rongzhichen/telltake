@@ -1,6 +1,6 @@
 # ADR-039: Keep Possible alternatives separate until creator confirmation
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

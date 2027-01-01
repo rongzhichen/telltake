@@ -1,6 +1,6 @@
 # ADR-001: Start with transcript-first rough-cut editing for Chinese storytelling creators
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-17
 
 ## Context

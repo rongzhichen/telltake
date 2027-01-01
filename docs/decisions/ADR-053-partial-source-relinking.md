@@ -1,6 +1,6 @@
 # ADR-053: Allow partial inspection during source relinking
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
 
 ## Context

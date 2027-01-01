@@ -1,7 +1,9 @@
 # ADR-108: Reversible pause shortening and transition review
 
-Status: Accepted for the local macOS validation workflow, September 19, 2026.
-Related: ADR-107; creator edit history and preview/export contracts.
+**Status:** Accepted, 2026-09-19.
+**Related:** ADR-107; creator edit history and preview/export contracts.
+
+**Note (2026-11-15):** Shipped. ADR-111 keeps pause shortening manual and rules out automatic silence removal.
 
 ## Decision
 

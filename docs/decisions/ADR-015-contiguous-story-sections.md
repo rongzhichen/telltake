@@ -1,6 +1,6 @@
 # ADR-015: Restrict v1 story removals to contiguous utterance ranges
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

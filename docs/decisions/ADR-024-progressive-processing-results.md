@@ -1,6 +1,6 @@
 # ADR-024: Expose processing stages progressively
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

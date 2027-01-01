@@ -1,3 +1,5 @@
+> **Historical v1 specification.** For Telltake 1.1.0, see the [current documentation](README.md) and [release notes](../CHANGELOG.md).
+
 # Telltake — v1 product brief
 
 ## Product promise
@@ -24,7 +26,7 @@ The launch creator is a Rednote-style solo storyteller who records chronological
 4. The transcript is inspectable at once. Editing waits for a rough cut.
 5. **Generate rough cut** sends the transcript text, never audio, to OpenAI GPT-5.6 Sol and receives the **AI Rough Cut**: the continuous passages worth keeping. The app validates every quoted passage against the saved transcript; anything it cannot place exactly is kept and marked **Needs review** with the reason.
 6. Gaps between two removed lines are removed by default with a visual-content warning and a restore; all other no-speech footage stays.
-7. The creator reviews in the transcript: keep or remove lines and gaps, switch takes, adjust line ends, shorten pauses, correct text, undo and redo. The first manual change creates a **Creator Cut**; the AI baseline stays intact.
+7. The creator reviews in the transcript: keep or remove lines and gaps, adjust line ends, shorten pauses, correct text, undo and redo. The first manual change creates a **Creator Cut**; the AI baseline stays intact.
 8. **Preview full cut**, then **Approve this cut** for that exact plan.
 9. **Export MP4…** renders one local file from the original clips, preserving resolution, frame rate, aspect ratio, audio and colour (HDR sources become 10-bit HEVC with the source's colour tags).
 
@@ -36,7 +38,7 @@ The primary editing objects are:
 
 - **Line** (utterance) — a sentence- or speech-unit-sized transcript row that can be kept or removed. Removed lines stay visible, dimmed, with a direct Keep / restore.
 - **No-speech row** (gap) — a stretch of the recording with no transcribed speech, shown with its duration and playable. It may hold useful footage, so it is kept unless the rule in step 6 applies or the creator removes or shortens it.
-- **Take group** — repeated attempts at the same thought, potentially crossing clip boundaries. A group collapses to the preferred take with a badge such as "AI picked take 2 of 3 · Show alternatives"; alternatives expand in recording order and are individually playable. Possible alternatives the AI could not group safely stay as separate rows the creator can compare, group or ignore.
+- **Take group** (legacy; a project made with 1.0.x has none, because only the retired take analysis creates them) — repeated attempts at the same thought, potentially crossing clip boundaries. A group collapses to the preferred take with a badge such as "AI picked take 2 of 3 · Show alternatives"; alternatives expand in recording order and are individually playable. Possible alternatives the AI could not group safely stay as separate rows the creator can compare, group or ignore.
 
 Words and word timing remain internal metadata for alignment and boundaries. The creator can adjust the two ends of a line and the edges of an AI removal, both snapped to real frames; arbitrary middle-of-sentence word deletion, splitting or merging lines, and transcript-driven reordering are out of scope.
 
@@ -54,7 +56,7 @@ The editable working cut created automatically the first time the creator manual
 
 ### Legacy: AI Clean Cut
 
-Earlier builds generated a precision-first mechanical **AI Clean Cut** from per-utterance take analysis. The shipped app no longer runs that analysis; projects that contain such cuts still open, and their cuts remain reviewable. Retiring the underlying model is scheduled in [post-launch actions].
+Earlier builds generated a precision-first mechanical **AI Clean Cut** from per-utterance take analysis. The shipped app no longer runs that analysis; projects that contain such cuts still open, and their cuts remain reviewable. That code was removed on 2026-11-15 ([ADR-121](decisions/ADR-121-retire-take-analysis-and-story-cut.md)); such projects still open and their cuts can still be edited, previewed and exported.
 
 ### Planned after v1: AI Story Cut
 
@@ -105,6 +107,8 @@ Track separately: Rough Cut precision at the line level; critical false exclusio
 
 ## Explicitly out of scope for v1
 
+This list describes v1. For work after v1, ADR-111 lifts three of these: captions, music, and word-level deletion by the creator. Each needs its own ADR before it is built. Automatic silence or filler-word removal stays out by decision.
+
 - B-roll selection, captions, music, transitions and effects, color grading
 - multi-camera editing; multi-speaker conversations and overlapping speech
 - dialect-heavy speech and a Cantonese guarantee
@@ -118,4 +122,4 @@ Track separately: Rough Cut precision at the line level; critical false exclusio
 
 - Held-out evaluation: number of creators and recordings, and the annotation workflow for disagreements between creator and expert labels
 - When and how the Story Cut returns on the Rough Cut's passage representation
-- Whether the per-utterance take analysis is retired outright or replaced (post-launch action P1)
+- Target market, and whether to run a hosted service (see the roadmap's open decisions)

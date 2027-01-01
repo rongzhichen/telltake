@@ -3,6 +3,7 @@
 - Status: Accepted
 - Date: 2026-09-16
 - Scope: EC-09; implements the adopted undo/redo contract in ADR-064 and ADR-065.
+- Note (2026-11-15): Amended by ADR-120: the sentence "Sessionless EC-08 callers remain supported" no longer holds. Every Creator edit requires an open edit session.
 
 ## Decision
 

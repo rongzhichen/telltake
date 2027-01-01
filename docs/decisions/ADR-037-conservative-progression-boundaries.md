@@ -1,6 +1,6 @@
 # ADR-037: Treat uncertain story progression as a group boundary
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

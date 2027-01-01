@@ -1,8 +1,9 @@
 # ADR-095: Prepare bounded cloud audio without changing the source timeline
 
-- Status: Accepted
+- Status: Superseded by ADR-106
 - Date: 2026-09-18
 - Scope: EC-19 continuation; amends ADR-094's per-clip audio limitation
+- Note (2026-11-15): Superseded for the app. The compress-and-chunk preparer serves the Whisper client in `EasycutCloudDev`, which only the command-line tools link; the app prepares one WAV per clip for Doubao.
 
 ## Decision
 

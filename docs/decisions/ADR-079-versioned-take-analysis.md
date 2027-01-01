@@ -1,8 +1,10 @@
 # ADR-079: Persist conservative, versioned take-analysis evidence
 
-- Status: Accepted
+- Status: Superseded by ADR-121
+- Note (2026-11-15): The implementation was removed by ADR-121. The code is kept on the git branch `archive/take-analysis-story-cut`; projects made by earlier builds still open.
 - Date: 2026-09-16
 - Scope: EC-06; implements ADR-034–ADR-045 and ADR-069–ADR-071
+- Note (2026-11-15): The Luna take-analysis client was removed on 2026-09-21 (ADR-113), so the app never starts this analysis. The Core types remain so that saved projects open; whether to retire them is an open decision in the roadmap. `TakeAnalysisInput` and the `analysis_run` storage are still used by the AI Rough Cut (ADR-107).
 
 ## Decision
 

@@ -1,11 +1,13 @@
 # ADR-103: Detect and review complete passage takes
 
-- Status: Accepted implementation; live quality evaluation pending
+- Status: Superseded by ADR-121
+- Note (2026-11-15): The implementation was removed by ADR-121. The code is kept on the git branch `archive/take-analysis-story-cut`; projects made by earlier builds still open.
 - Date: 2026-09-18
 - Scope: Improvement point 5; EC-06/07/11/13/19
 - Amends: ADR-079 candidate contract, ADR-034/044 local search restrictions for new
   passage analysis, ADR-041 single-utterance candidate representation, ADR-102
   take transport/version. Old versions remain readable under their existing rules.
+- Note (2026-11-15): The passage adapter was removed with the Luna client on 2026-09-21 (ADR-113). No new passage data can be produced; saved passage groups remain readable.
 
 ## Decision
 

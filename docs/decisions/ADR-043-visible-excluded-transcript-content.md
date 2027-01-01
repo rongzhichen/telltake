@@ -1,6 +1,6 @@
 # ADR-043: Keep excluded content visible and reversible
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-26
 
 ## Context

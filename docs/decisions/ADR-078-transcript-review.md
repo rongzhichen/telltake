@@ -3,6 +3,7 @@
 - Status: Accepted
 - Date: 2026-09-16
 - Scope: EC-05; implements ADR-007, ADR-033, ADR-060, ADR-062
+- Note (2026-11-15): Amended by ADR-109: the two-second display threshold below is gone, and every positive inferred gap is a row. "Read-only" describes this ticket only; editing arrived with ADR-081.
 
 ## Decision
 

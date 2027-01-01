@@ -1,6 +1,6 @@
 # ADR-026: Prefill the Story Cut target with 3–5 minutes
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

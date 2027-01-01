@@ -1,6 +1,6 @@
 # ADR-018: Export one locally rendered MP4 for v1
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

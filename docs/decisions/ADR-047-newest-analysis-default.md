@@ -1,6 +1,6 @@
 # ADR-047: Show the newest successful analysis by default
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
 
 ## Context

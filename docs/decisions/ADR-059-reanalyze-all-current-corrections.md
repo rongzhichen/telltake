@@ -1,6 +1,6 @@
 # ADR-059: Use all current text corrections for corrected-text reanalysis
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
 
 ## Context

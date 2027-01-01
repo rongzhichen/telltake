@@ -1,6 +1,6 @@
 # ADR-045: Keep take-search guardrails internal in v1
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
 
 ## Context

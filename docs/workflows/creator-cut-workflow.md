@@ -1,3 +1,5 @@
+> **Historical v1 specification.** For Telltake 1.1.0, see the [current documentation](../README.md) and [release notes](../../CHANGELOG.md).
+
 # Creator Cut operations (EC-08–EC-09)
 
 In the transcript review window, choose AI Clean Cut, AI Story Cut (when present),

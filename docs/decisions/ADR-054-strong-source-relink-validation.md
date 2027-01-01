@@ -1,7 +1,8 @@
 # ADR-054: Validate relinked clips with strong source identity
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
+- Note (2026-11-15): Partly in force. The section "Session reuse for local editing (2026-09-18)" below describes the inspection cache the app uses, and ADR-089 cites it. Relink validation itself is governed by ADR-075.
 
 ## Context
 

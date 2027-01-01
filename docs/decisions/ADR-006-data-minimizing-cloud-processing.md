@@ -1,6 +1,6 @@
 # ADR-006: Use cloud intelligence with stage-specific data minimization
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-17
 
 ## Context

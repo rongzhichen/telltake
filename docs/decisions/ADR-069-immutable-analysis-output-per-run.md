@@ -1,6 +1,6 @@
 # ADR-069: Keep AI analysis outputs immutable per run
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
 
 ## Context

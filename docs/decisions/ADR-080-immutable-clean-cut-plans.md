@@ -1,8 +1,10 @@
 # ADR-080: Materialize conservative immutable Clean Cut plans
 
-- Status: Accepted
+- Status: Superseded in part by ADR-107
+- Note (2026-11-15): Clean Cut materialization from take analysis was removed by ADR-121. The plan hash, the immutability of AI baselines and the newest-request activation rule stay in force and are used by the AI Rough Cut.
 - Date: 2026-09-16
 - Scope: EC-07; implements ADR-003, ADR-014, ADR-043, ADR-063, ADR-073
+- Note (2026-11-15): The app no longer builds a mechanical Clean Cut; the AI Rough Cut is stored in the same `ai_clean` slot. The plan-hash and immutability rules below still apply to every cut.
 
 ## Decision
 

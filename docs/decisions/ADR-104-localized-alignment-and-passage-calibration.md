@@ -1,8 +1,9 @@
 # ADR-104: Localize alignment uncertainty; keep uncalibrated passage cuts withheld
 
-- Status: Accepted implementation; automatic-selection quality gate not passed
+- Status: Superseded by ADR-106
 - Date: 2026-09-18 (live measurements continued September 19 UTC)
 - Scope: improvement point 6; amends ADR-096, ADR-098 and ADR-103
+- Note (2026-11-15): Superseded for the app's transcription provider. The Whisper v6 alignment exists only in `EasycutCloudDev`, and passage calibration is not run. The "latest successfully completed take" prior below survives as a preference in ADR-107's prompt.
 
 ## Alignment evidence
 
@@ -136,7 +137,7 @@ Automatic passage cutting remains disabled until this policy passes evaluation.
 
 ## Verification
 
-See [point-6 development evaluation].
+See the [retake experiment decision](ADR-105-development-retake-rough-cuts.md).
 Offline tests cover localized uncertainty, bilingual text, repetition, negation,
 point timings, token/segment crossings, pauses, chunk offsets, invalid text and
 timing, threshold boundaries, unique-fact/progression protection, boundary versus

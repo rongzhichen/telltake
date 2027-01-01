@@ -1,9 +1,11 @@
 # ADR-083: Persist explicitly requested Story Cut proposals
 
-- Status: Accepted
+- Status: Deferred
+- Note (2026-11-15, ADR-121): The implementation described below was removed. A future Story Cut starts from the Rough Cut's passages, not from this code. A Story Cut saved by an earlier build still opens as a cut.
 - Date: 2026-09-16
 - Scope: EC-10, implementing ADR-004, ADR-010, ADR-015, ADR-016 and ADR-025–027
   under ADR-073's exact-parent and result-activation rules.
+- Note (2026-11-15): Deferred from v1 on 2026-09-20 and not on the roadmap (ADR-111). The app has no Story client and shows no generation controls. Story proposals saved by earlier builds can still be reviewed and restored. The text below is kept as the design that was built.
 
 ## Decision
 

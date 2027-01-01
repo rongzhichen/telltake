@@ -1,6 +1,6 @@
 # ADR-004: Suggest story-level cuts to reach a target duration
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-17
 
 ## Context

@@ -1,6 +1,6 @@
 # ADR-048: Do not merge analysis runs into Creator Cuts in v1
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
 
 ## Context

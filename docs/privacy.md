@@ -39,8 +39,9 @@ estimate; it is not your invoice.
 - **Your video** is never uploaded. It is read for import checks, playback,
   preview and export only.
 - **Your keys** are stored in the login Keychain, service
-  `com.easycut.cloud.openai.v1`, one item per provider. They are never written
-  to a project, a log or a diagnostics report.
+  `com.easycut.cloud.openai.v1`, in a single item (account `settings-v2`) that
+  holds both keys, your agreement and the result of the key check. They are never
+  written to a project, a log or a diagnostics report.
 - **Your agreement** is stored in the Keychain with the version you agreed to;
   a revocation marker is also written at
   `~/Library/Application Support/Easycut/cloud-processing-denied`, so a
@@ -77,13 +78,13 @@ The people who record footage used to develop Telltake give purpose-specific
 consent; editing consent is not consent to evaluation or model improvement, and
 a held-out evaluation set is kept apart from development. No recording,
 transcript or provider response is in this repository, and the terms in
-`LICENSE` grant no rights to them. Test fixtures are generated tone and colour.
+[the documentation licence](../LICENSE) grant no rights to them. Test fixtures are generated tone and colour.
 
-## Where this is enforced in the code
+## Where this is enforced in the private application code
 
 `Sources/EasycutCloud/CloudAccess.swift` (agreement and revocation),
 `KeychainCloudSettings.swift` and `RevocationProtectedSettings.swift` (storage),
-`DoubaoTranscriptionClient.swift` and `OpenAITextCleanupClient.swift` (exactly
+`DoubaoTranscriptionClient.swift` and `OpenAIRoughCutClient.swift` (exactly
 what each request contains), `Sources/EasycutMedia/DoubaoAudioPreparer.swift`
 (the audio that is sent), and `Sources/EasycutMac/ReviewDiagnostics.swift`
 (what a diagnostics report may contain). Tests in `Tests/EasycutCloudTests`

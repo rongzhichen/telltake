@@ -3,6 +3,7 @@
 - Status: Accepted
 - Date: 2026-09-18
 - Scope: EC-19; supplements ADR-093 and ADR-077
+- Note (2026-11-15): Keychain storage, the independent denial marker and the no-automatic-retry rule are in force. The model names and the take and Story test configurations below are historical (ADR-100, ADR-106, ADR-107, ADR-113): validation checks GPT-5.6 Sol only, and ADR-106 added the Doubao key.
 
 ## Decisions approved by the user
 

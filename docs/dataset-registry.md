@@ -1,6 +1,6 @@
 # Dataset registry operations
 
-EC-18A implements the local collection boundary in `EasycutCore.DatasetRegistry`.
+EC-18A implements the local collection boundary in `EasycutEvaluation.DatasetRegistry`.
 Use one registry for the entire development and held-out corpus, not one per
 creator or project. This is an operator API; the ordinary macOS editing/import
 screen does not enroll recordings in a research dataset. No real creator data
@@ -10,8 +10,8 @@ was used in its implementation or tests.
 
 The registry directory contains `registry.sqlite` and, by default, `artifacts/`.
 The independent schema version is **1**, defined by
-[`dataset_0001.sql`]. It is not
-the project schema (currently version 7). Future
+[`dataset_0001.sql`](evaluation/dataset_0001.sql). It is not
+the project schema (currently version 11). Future
 registry changes require new ordered migrations; do not rewrite version 1 once
 it has shipped. Opening an unknown version fails.
 

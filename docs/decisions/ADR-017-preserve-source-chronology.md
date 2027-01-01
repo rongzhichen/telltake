@@ -1,6 +1,6 @@
 # ADR-017: Keep v1 edits in original chronological order
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

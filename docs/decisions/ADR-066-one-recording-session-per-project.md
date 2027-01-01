@@ -1,6 +1,6 @@
 # ADR-066: Scope each v1 project to one recording session
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
 
 ## Context

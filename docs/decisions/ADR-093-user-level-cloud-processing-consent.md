@@ -5,6 +5,7 @@
 - Scope: EC-19 small-scale testing phase; integration validation complete; EC-18 quality gate separate
 - Amends: ADR-072's unresolved provider/model choice; clarifies ADR-006,
   ADR-022 and ADR-077 cloud authorization and deletion boundaries
+- Note (2026-11-15): The consent rules are in force. The providers named below are not: transcription audio goes to Doubao (ADR-106) and text analysis uses GPT-5.6 Sol (ADR-107, after ADR-100). `whisper-1` and `gpt-5.6-terra` are historical.
 
 ## Decision
 

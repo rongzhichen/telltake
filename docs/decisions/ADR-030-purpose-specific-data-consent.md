@@ -1,7 +1,8 @@
 # ADR-030: Separate evaluation consent from improvement consent
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
+- Note (2026-11-15): Still referenced as a rule in force: ADR-093 names this ADR for purpose-specific consent. The dataset registry that implements it (ADR-076) is not run by the app.
 
 ## Context
 

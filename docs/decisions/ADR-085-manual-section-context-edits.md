@@ -1,6 +1,7 @@
 # ADR-085: Manual Story section and curated context edits
 
 - Status: Accepted
+- Note (2026-11-15, ADR-121): The Story-section half of this decision was removed. Removing and restoring no-speech rows is unchanged.
 - Date: 2026-09-17
 - Scope: EC-12, implementing ADR-015 and ADR-060–062
 

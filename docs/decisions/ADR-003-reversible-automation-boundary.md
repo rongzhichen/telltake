@@ -1,6 +1,6 @@
 # ADR-003: Automate high-confidence mechanical cleanup, suggest creative edits
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-17
 
 ## Context

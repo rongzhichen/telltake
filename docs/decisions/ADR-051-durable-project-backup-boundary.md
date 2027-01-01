@@ -1,6 +1,6 @@
 # ADR-051: Back up canonical state, not caches
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
 
 ## Context

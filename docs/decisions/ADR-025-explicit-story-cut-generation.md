@@ -1,6 +1,6 @@
 # ADR-025: Generate the AI Story Cut only after explicit target input
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

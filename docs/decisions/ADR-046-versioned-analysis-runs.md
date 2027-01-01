@@ -1,6 +1,6 @@
 # ADR-046: Preserve prior results across reanalysis
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
 
 ## Context

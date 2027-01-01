@@ -1,8 +1,9 @@
 # ADR-101: Keep transcript editing beside cut preview
 
-- Status: Accepted
+- Status: Superseded in part by ADR-119
 - Date: 2026-09-18
 - Scope: Improvement point 3; desktop review surfaces in EC-05/08/13/15
+- Note (2026-11-15): The layout below (transcript left at 58%, preview right) was replaced in 1.0.1. Search, adjustable text size and the remembered divider remain.
 
 ## Decision
 

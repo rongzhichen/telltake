@@ -1,6 +1,6 @@
 # ADR-005: Launch with Mandarin-first single-speaker recordings
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-17
 
 ## Context

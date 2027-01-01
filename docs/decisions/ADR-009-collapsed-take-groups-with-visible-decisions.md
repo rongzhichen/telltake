@@ -1,6 +1,6 @@
 # ADR-009: Collapse take groups while exposing the AI decision
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

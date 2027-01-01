@@ -1,7 +1,8 @@
 # ADR-060: Preserve standalone visual-only spans by default
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
+- Note (2026-11-15): Narrowed by ADR-109: a gap enclosed by two fully removed utterances is removed by default, with a warning and a restore. Other no-speech footage is still preserved, and ADR-111 keeps automatic silence removal out.
 
 ## Context
 

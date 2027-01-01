@@ -1,6 +1,6 @@
 # ADR-056: Preserve transcription results as immutable versions
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
 
 ## Context

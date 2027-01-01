@@ -3,6 +3,7 @@
 - Status: Accepted
 - Date: 2026-09-17
 - Scope: EC-16; implements ADR-018, ADR-055, ADR-073, ADR-089 and ADR-090
+- Note (2026-11-15): Amended by ADR-112: "H.264 video" below is now true only for 8-bit SDR sources. HDR and 10-bit sources are written as 10-bit HEVC with the source's colour tags.
 
 ## Decision
 

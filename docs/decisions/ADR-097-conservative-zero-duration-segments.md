@@ -1,8 +1,9 @@
 # ADR-097: Preserve text at zero-duration segment boundaries
 
-- Status: Accepted
+- Status: Superseded by ADR-106
 - Date: 2026-09-18
 - Scope: Test23 transcription bug fix; supplements ADR-095 and ADR-096
+- Note (2026-11-15): Superseded for the app. This rule applies to the Whisper client in `EasycutCloudDev`, which only the command-line tools link.
 
 Test23 returned a segment with start and end both at 29,959,999 microseconds.
 ADR-096 handles point words but deliberately rejects point segments. This fix

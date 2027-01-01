@@ -3,6 +3,8 @@
 - Status: Accepted
 - Date: 2026-09-17
 - Scope: EC-15; ADR-033, ADR-052–053, ADR-063 and ADR-073
+- Note (2026-11-15): The rule that an unmanaged jump invalidates the viewing is unchanged, but how a jump is recognised was corrected. The player's "time jumped" notification is also posted when playback starts and can arrive late on a busy Mac, so it is no longer treated as a jump by itself. While playing, it counts as a jump only if the position moved in a way the coverage rule cannot explain; while paused or ended, only if the clock moved at all. See roadmap Stage 1.
+- Note (2026-12-31): [ADR-128](ADR-128-approval-without-a-full-viewing.md) amends this decision. Approval no longer needs a completed preview; the app asks first when the cut was not watched in full, and each export's record says whether it was. Everything else here stands.
 
 ## Decision
 

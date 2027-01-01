@@ -1,6 +1,6 @@
 # ADR-027: Prefer the best coherent Story Cut when the target is unattainable
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

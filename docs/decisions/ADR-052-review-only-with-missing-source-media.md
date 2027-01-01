@@ -1,6 +1,6 @@
 # ADR-052: Open projects in review-only mode when source clips are missing
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
 
 ## Context

@@ -1,6 +1,6 @@
 # ADR-032: Use active creator review time as the primary success metric
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

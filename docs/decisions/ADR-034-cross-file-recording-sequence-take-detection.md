@@ -1,6 +1,6 @@
 # ADR-034: Define local take detection over the ordered recording sequence
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

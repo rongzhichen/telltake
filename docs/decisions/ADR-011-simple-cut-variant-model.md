@@ -1,6 +1,6 @@
 # ADR-011: Preserve two AI baselines and one creator working cut
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

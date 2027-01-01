@@ -1,6 +1,6 @@
 # ADR-002: Define v1 as a reviewable rough-cut accelerator
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-17
 
 ## Context

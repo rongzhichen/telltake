@@ -1,6 +1,6 @@
 # ADR-038: Surface uncertain repeats as non-applied suggestions
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

@@ -1,6 +1,6 @@
 # ADR-036: Make source-clip inclusion nondestructive
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

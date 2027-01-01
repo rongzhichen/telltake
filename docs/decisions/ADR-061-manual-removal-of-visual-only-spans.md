@@ -1,6 +1,6 @@
 # ADR-061: Allow explicit manual removal of visual-only spans
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
 
 ## Context

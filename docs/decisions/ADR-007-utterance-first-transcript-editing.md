@@ -1,6 +1,6 @@
 # ADR-007: Use utterances for creator edits and words for alignment
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

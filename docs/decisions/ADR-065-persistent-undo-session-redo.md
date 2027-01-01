@@ -1,6 +1,6 @@
 # ADR-065: Persist undo history and scope redo to the editing session
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
 
 ## Context

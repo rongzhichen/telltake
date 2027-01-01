@@ -4,6 +4,7 @@
 - Date: 2026-09-12
 - Scope: EC-02 implementation
 - Amends: ADR-035 and ADR-067 (ordering and revision details); ADR-072 (Apple deployment minimums)
+- Note (2026-11-15): The clause "package deployment minimums macOS 10.15 and iOS 13" is out of date. `Package.swift` declares macOS 13 and no iOS platform.
 
 ## Decision
 

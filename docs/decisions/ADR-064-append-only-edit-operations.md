@@ -1,6 +1,6 @@
 # ADR-064: Store edit operations as append-only provenance
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-27
 
 ## Context

@@ -1,8 +1,8 @@
 # ADR-106: Doubao Turbo transcription with review-only acoustic evidence
 
-- Status: Accepted for the macOS validation prototype
-- Date: 2026-09-19
-- Amends the provider choice in ADR-104; its preservation and uncertainty rules remain.
+**Status:** Accepted, 2026-09-19. Amends the provider choice in ADR-104; its preservation and uncertainty rules remain.
+
+**Note (2026-11-15):** This is the shipped transcription path, no longer a prototype choice. ADR-110 supersedes the one-clip-at-a-time preparation described below. The Whisper adapter mentioned below now lives in `EasycutCloudDev`, outside the app (ADR-113).
 
 ## Decision
 

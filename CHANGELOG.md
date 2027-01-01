@@ -1,11 +1,59 @@
-# Changelog
+# What’s new in Telltake
 
-All notable changes to Telltake. Dates are the day the work landed in the
-repository; the version is the app's `CFBundleShortVersionString`.
+## 1.1.0 · December 2, 2026 — Captions, music and voice levels
 
-## 1.0.1 — 2026-09-23
+Build captions from your edited transcript, then bring your voice and music into balance.
 
-The first downloadable build, with a redesigned workspace. 1.0.0 was the source
+- **Captions follow your edits.** Preview captions over the video. They include your text corrections and skip words you’ve removed.
+- **Choose how to deliver captions.** Export an SRT file or burn captions into an 8-bit SDR MP4 at the top, middle or bottom. For HDR or 10-bit footage, use the SRT file.
+- **Add your own music.** Choose one track and set its level. It loops to fill the cut and gets quieter when you speak.
+- **Level voice** brings each clip to −16 LUFS to keep speech at a consistent volume across takes.
+
+The 1.1.0 build was recorded on January 1, 2027. It includes all five milestones.
+
+## 1.0.5 · November 18, 2026 — Finer cuts and faster pauses
+
+Keep a good take even when a few words or a long pause get in the way.
+
+- **Edit within a line.** Select consecutive words to remove or restore them. Removed words stay visible with a strikethrough. This option appears only where word timing is reliable.
+- **Set the pace.** Choose 1× to 2× for the whole cut. Fast-forward a single stretch without speech at 2× to 16×, or apply it to every gap longer than a duration you choose. Audio keeps its pitch through 2× and goes silent above 2×.
+- **Review from the keyboard.** Space plays or pauses, Option–Space plays the selected row, Delete removes it, and Return keeps or restores it.
+- **Export on your terms.** Watching the full cut is optional. If you skip part of it, Telltake shows how much you watched and asks once before you proceed. Export progress now shows a percentage.
+- Fixed a false playback failure when starting a preview on a busy Mac. Export also works on drives without hard links, including FAT32.
+
+## 1.0.4 · November 4, 2026 — A simpler start, with or without AI
+
+Choose how to make your first cut after transcription.
+
+- **Start without AI** creates a Full recording cut locally. It keeps everything for manual editing, with no extra request or charge.
+- **Transcribe and cut…** confirms the clip order, transcribes the recording and requests an AI Rough Cut in one flow, with one confirmation.
+- **Know when you’ll pay.** Telltake asks before each paid rough cut, shows what the previous request cost and flags unchanged input since the latest rough cut.
+- **Simplified Chinese** follows your Mac’s language setting. The machine translation is still awaiting human review.
+- **Dark mode** works across all three windows. Windows remember their size and position, and file pickers show only relevant file types.
+
+## 1.0.3 · October 21, 2026 — Easier clip management and recovery
+
+Rearrange a recording and go back to an earlier sequence without losing the edits that belong to it.
+
+- **Drag and drop** videos into the project window, then drag clips into order.
+- **Restore Earlier Clips** brings back a previous clip order with its transcript and cuts.
+- Projects with a missing or damaged `manifest.json` can reopen. Telltake rebuilds the file from the project database.
+- Inspecting many clips at once no longer freezes the app. Edits can continue while the recovery report runs.
+- Removed the old take analysis and Story Cut controls and their underlying code. Older projects still open with their saved cuts.
+
+## 1.0.2 · October 7, 2026 — Safer requests and faster editing
+
+Long recordings are quicker to navigate, and a late reply can’t overwrite a newer cut.
+
+- **Paid results are preserved** if a reply arrives just as you press Stop. A rough cut that finishes late no longer replaces a newer one.
+- The project window refreshes when a rough cut finishes in the review window and after a failed run.
+- Busy providers now trigger a message with next steps. Extra spaces around a pasted API key no longer cause a failure.
+- Telltake deletes extracted audio from the project cache when transcription finishes.
+- **Faster on long recordings.** Transcript search and line status checks are faster. Edits, approvals and export requests skip full reads of unchanged clips already checked in the same session.
+
+## 1.0.1 · September 23, 2026 — Redesigned workspace
+
+This build is no longer offered for download. It introduced the redesigned workspace. 1.0.0 was the source
 freeze and was not distributed.
 
 - **New look.** A shared navy and teal theme with a sidebar using the app icon and
@@ -21,7 +69,7 @@ freeze and was not distributed.
   429 tests pass, including new tests for the grouped transcript.
 - Distributed as an ad-hoc signed DMG; see the first-launch note on telltake.com.
 
-## 1.0.0 — source freeze, 2026-09-22 (not distributed)
+## 1.0.0 · September 22, 2026 — Initial source freeze
 
 The first release: a macOS app that turns a multi-clip talking-head recording
 into a reviewable rough cut by editing its transcript. Earlier history (before

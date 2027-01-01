@@ -1,6 +1,6 @@
 # ADR-033: Keep editing transcript-first with read-only timeline context
 
-- Status: Proposed
+- Status: Proposed (historical)
 - Date: 2026-08-18
 
 ## Context

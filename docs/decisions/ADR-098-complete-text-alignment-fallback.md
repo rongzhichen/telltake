@@ -1,8 +1,9 @@
 # ADR-098: Keep complete segment text when word timing cannot be assigned
 
-- Status: Accepted
+- Status: Superseded by ADR-106
 - Date: 2026-09-18
 - Scope: Test23 transcription fix; supplements ADR-096 and ADR-097
+- Note (2026-11-15): Superseded for the app. This rule applies to the Whisper client in `EasycutCloudDev`, which only the command-line tools link.
 
 Test23 returned `unassigned_words; values=[448,458]`. The diagnostic establishes
 that ten words failed midpoint-based assignment, but contains neither their text

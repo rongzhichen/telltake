@@ -1,3 +1,5 @@
+> **Historical v1 specification.** For Telltake 1.1.0, see the [current documentation](../README.md) and [release notes](../../CHANGELOG.md).
+
 # Story Cut operations (EC-10)
 
 Story generation is optional. With a Story provider configured, choose **Generate
